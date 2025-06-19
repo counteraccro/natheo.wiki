@@ -1,1 +1,1 @@
-footer
+_Natheo CMS 2023-2025_
